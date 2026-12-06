@@ -8,6 +8,8 @@ hand-written perspective projection (no Three.js or other 3D library).
 
 - Side-by-side stereo pair (parallel viewing by default, with a cross-eyed option)
 - Edges and vertices depth-sorted together (painter's algorithm)
+- Hidden-surface removal: per-eye back-face culling hides edges and vertices
+  that touch no front-facing face
 - Drag to rotate: a "true trackball" (rolling ball) mode, or a virtual
   trackball (arcball) mode
 - Logarithmic camera-distance slider that adjusts the field of view to keep

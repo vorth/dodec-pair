@@ -8,6 +8,8 @@
 <script type="module" src="main.js"></script>
 </head>
 <body>
+  <h1>Dodecahedron Stereo Pair</h1>
+  <h2>With hidden-face removal</h2>
   <div class="pair">
     <svg id="left"  viewBox="0 0 250 250"></svg>
     <svg id="right" viewBox="0 0 250 250"></svg>
@@ -20,6 +22,27 @@
     <label><input type="checkbox" id="rollingBall" checked> True trackball (drag direction only)</label>
     <div>Drag in either square to rotate.</div>
   </div>
+  <p class="texxt" style="margin: 70px auto 0;">
+    If you ignore the interactivity, this simple demo essentially reproduces the final project
+    from my first computer graphics course, in January of 1980.
+    That program was written in BASIC, and ran on an
+    <a href="https://www.hpmuseum.net/display_item.php?hw=411">HP 2000 timeshare computer</a>,
+    driving a <a href="https://hpmuseum.net/display_item.php?hw=79">HP 4-pen plotter</a>.
+    My code was supported by a simple library, written in BASIC by my professor, Craig Cornelius,
+    so my code did not need to know the printer's control language directly.
+  </p>
+  <p class="texxt">
+    That project started my journey toward authoring
+    <a href="https://www.vzome.com/">vZome</a> more than twenty years later.
+    I still remember my joy at discovering the golden ratio in the coordinates
+    for the vertices of the dodecahedron, when I looked them up in a
+    physical encylopedia in the campus library!
+  </p>
+  <p class="texxt">
+    This is also a demonstration of the ability to do 3D graphics using only
+    browser-native SVG, with no WebGL or WebGPU needed,
+    for very simple 3D models.
+  </p>
 
 </body>
 </html>
