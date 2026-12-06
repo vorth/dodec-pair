@@ -1,0 +1,37 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #fafafa;
+  color: #222;
+  margin: 24px;
+}
+.pair {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+}
+.pair svg {
+  width: 250px;
+  height: 250px;
+  border: 1px solid #333;
+  background: #fff;
+  touch-action: none;
+  cursor: grab;
+  user-select: none;
+}
+.pair svg + svg {
+  margin-left: -1px; /* share the abutting border */
+}
+.pair svg.dragging { cursor: grabbing; }
+line { stroke: #2a5d9f; stroke-linecap: round; }
+circle { fill: #d9534f; stroke: #fff; stroke-width: 1; }
+.controls {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  width: fit-content;
+  margin: 12px auto 0;
+  font-size: 14px;
+}
+.controls label { display: flex; align-items: center; gap: 6px; }
+#distanceValue { display: inline-block; width: 3em; font-variant-numeric: tabular-nums; }
